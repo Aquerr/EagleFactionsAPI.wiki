@@ -12,4 +12,4 @@ Take a look at the wiki below to get to know how to use EagleFactionsAPI!
 
 ## Menu
 
-Page in construction...
+* [Usage](https://github.com/Aquerr/EagleFactionsAPI/wiki/Usage)
