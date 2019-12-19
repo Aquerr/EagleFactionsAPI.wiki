@@ -13,3 +13,7 @@ Take a look at the wiki below to get to know how to use EagleFactionsAPI!
 ## Menu
 
 * [Usage](https://github.com/Aquerr/EagleFactionsAPI/wiki/Usage)
+* [Accessing Factions](https://github.com/Aquerr/EagleFactionsAPI/wiki/Accessing-Factions)
+* [Accessing Protection System](https://github.com/Aquerr/EagleFactionsAPI/wiki/Accessing-Protection-System)
+* [Events](https://github.com/Aquerr/EagleFactionsAPI/wiki/Events)
+* [Javadoc]()
