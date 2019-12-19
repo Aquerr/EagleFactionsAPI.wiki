@@ -34,9 +34,9 @@ dependencies {
 
 Now you are ready to use EagleFactionsAPI in your own project.
 
-## Accessing the EagleFactions instance
+## Accessing EagleFactions instance
 
-Firstly, add the EagleFactions dependency to your plugin instance by specifying it in the **@Plugin annotation**. It is not required but it is a good practice to do it so that Sponge knows what is needed by your plugin.
+Firstly, add the **EagleFactions** dependency to your plugin instance by specifying it in the **@Plugin annotation**. It is not required but it is a good practice to do it so that Sponge knows what is needed by your plugin.
 ```
 @Plugin(id = "myawesomeplugin", name = "My awesome addon plugin",
 dependencies = {@Dependency(id = "eaglefactions")})
