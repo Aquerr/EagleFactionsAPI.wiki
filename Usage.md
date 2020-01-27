@@ -23,7 +23,6 @@ The first thing you need to do to use EagleFactionsAPI is to depend on it. The e
 
 ```
 repositories {
-    //
     maven { url "https://jitpack.io" }
 }
 
