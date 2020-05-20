@@ -27,7 +27,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly "com.github.Aquerr:EagleFactionsAPI:v0.13.1"
+    compileOnly "com.github.Aquerr:EagleFactionsAPI:v0.15.0"
 }
 ```
 
