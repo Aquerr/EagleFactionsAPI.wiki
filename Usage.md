@@ -14,7 +14,7 @@ The first thing you need to do to use EagleFactionsAPI is to depend on it. The e
 	<dependency>
 	    <groupId>com.github.Aquerr</groupId>
 	    <artifactId>EagleFactionsAPI</artifactId>
-	    <version>v0.13.1</version>
+	    <version>v0.15.0</version>
 	</dependency>
 </dependencies>
 ```
