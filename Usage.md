@@ -44,16 +44,15 @@ dependencies = {@Dependency(id = "eaglefactions")})
 Then, you can access EagleFactions instance in **GamePostInitilaizationEvent**.
 ```
 @Listener
-public void onPostInitialization(final GamePostInitializationEvent event)
-{
+public void onPostInitialization(final GamePostInitializationEvent event) {
+
     //Prints information to the server console about connecting to Eagle Factions.
     Sponge.getServer().getConsole().sendMessage(Text.of(TextColors.YELLOW, "Establishing connection with Eagle Factions..."));
 
     //Accessing EagleFactions instance
     EagleFactions eagleFactions = null;
     Optional<?> optionalEagleFactionsInstance = Sponge.getPluginManager().getPlugin("eaglefactions").get().getInstance();
-    if(optionalEagleFactionsInstance.isPresent())
-    {
+    if(optionalEagleFactionsInstance.isPresent()) {
         eagleFactions = (EagleFactions) optionalEagleFactionsInstance.get();
     }
     //Do something with EagleFactions
@@ -65,8 +64,7 @@ public void onPostInitialization(final GamePostInitializationEvent event)
     this.factionLogic = Sponge.getServiceManager().provide(FactionLogic.class).orElse(null);
     this.powerManager = Sponge.getServiceManager().provide(PowerManager.class).orElse(null);
 
-    if (this.factionLogic == null || this.powerManager == null)
-    {
+    if (this.factionLogic == null || this.powerManager == null) {
         Sponge.getServer().getConsole().sendMessage(Text.of(TextColors.RED, "No Eagle Factions found!"));
         return;
     }
