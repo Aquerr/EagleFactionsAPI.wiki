@@ -23,7 +23,7 @@ Map<String, Faction> factions = factionLogic.getFactions();
 
 # Saving factions
 
-As because `Faction` is **immutable by default** methods in `FactionLogic` should be used to save/update it.
+As because `Faction` is **immutable by default**, methods in `FactionLogic` should be used to save/update it.
 For example if we would want to add a claim to a faction, we could do the following:
 ```
 Faction myFaction = factionLogic.getFactionByPlayerUUID(playerUUID);
