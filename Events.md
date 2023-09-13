@@ -22,7 +22,6 @@ public MyFactionCreationListener {
 		}
 	}
 }
+```
 
 We are using here ``FactionCreateEvent.Post`` beacause we do not need to cancel this event. We just need to know that faction got created and ``Post`` event is perfect for us in that case.
-
-```
