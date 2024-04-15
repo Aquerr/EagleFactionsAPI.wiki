@@ -77,6 +77,6 @@ public void onConstructPlugin(final ConstructPluginEvent event)
 }
 ```
 
-Now when you have `EagleFactions` instance in your code you can play with it as you want. Javadocs should be self-explanatory. 😄
+Now when you have `EagleFactions` instance in your code, you can play with it as you want. Javadocs should be self-explanatory. 😄
 
 Want to see an example plugin that is using EagleFactionsAPI? Take a look at [EagleFactions-Economy](https://github.com/Aquerr/EagleFactions-Economy).
