@@ -38,9 +38,9 @@ factionLogic.addClaim(faction, claim);
 It is also possible to create a new faction by getting its builder from `EagleFactions` instance. Remember that after building it, you should pass it to `FactionLogic#addFaction`.
 ```
 Faction faction = eagleFactions.getBuilderForFaction(myFactionName, tag, leaderUUID)
-    .setDescription(myDescription)
-    .setPerms(myPerms)
-    .setMessageOfTheDay(messageOfTheDay)
+    .description(myDescription)
+    .ranks(ranks) // Remember that in default EF implementation, "default" and "leader" ranks are required to exist.
+    .messageOfTheDay(messageOfTheDay)
     ...moreMethods
     .build();
 
