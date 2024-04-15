@@ -62,6 +62,7 @@ public void onConstructPlugin(final ConstructPluginEvent event)
 	{
 		this.logger.error("EagleFactions not detected");
 		disablePlugin();
+                return;
 	}
 
 	// Now lets retrieve Eagle Factions instance from PluginContainer
