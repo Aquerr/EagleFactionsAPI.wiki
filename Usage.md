@@ -38,13 +38,13 @@ Now you are ready to use EagleFactionsAPI in your own project.
 Firstly, add the **EagleFactions** dependency to your plugin instance by specifying it in the **@Plugin annotation**. It is not required but it is a good practice to do it so that Sponge knows what is needed by your plugin.
 Add eaglefactions dependency in sponge configuration block in your build.gradle file:
 ```
-# Rest code
+# ...
 dependency("eaglefactions") {
 	loadOrder(PluginDependency.LoadOrder.AFTER) # Load our add-on after eaglefactions
 	optional(false)                             # Make the dependency required
 	version("1.0.1")                            # Used version of EagleFactions.
 }
-# Rest code
+# ...
 ```
 
 After that, you are ready to write some code 😄.
